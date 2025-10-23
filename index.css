@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+:root {
+    --primary: #106EBE;
+    --primary-light: #106dbe84;
+    --secondary: #0FFCBE;
+    --secondary-light:#0ffcbd86;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type:none;
+    text-decoration: none;
+}
+header{
+      background-color: black;
+      background: linear-gradient( #106EBE,#0FFCBE);
+      height:8vh;
+}
+.header-container{
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.nav-bar{
+    display: flex;
+    width: 300px;
+    height: 40px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.nav-bar a{
+    color: #000000ba;
+}
+.hero{
+    color: white;
+    height: 40px;
+    width: auto;
+    align-content: center;
+}
+.nav-bar li::after{
+    content: '';
+    display: block;
+    background-color: rgb(255, 255, 255);
+    height: 1.5px;
+    transform: scaleX(0);
+    transition: transform 300ms;
+}
+.nav-bar li:hover::after{
+   transform: scaleX(1);
+}
+.fa-bars{
+     color: white;
+     margin-top: 15px;
+     display: none;
+}
+@media only screen and(max-width:600px) {
+    .nav-bar{
+        display: none;
+    }
+    .menu-icon{
+        display: block ;
+    }
+    
+}
